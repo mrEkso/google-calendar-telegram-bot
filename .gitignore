@@ -1,0 +1,8 @@
+#jsons
+*.json
+#node_modules
+node_modules
+#idea
+.idea
+
+token.txt
