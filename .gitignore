@@ -6,3 +6,5 @@ node_modules
 .idea
 
 token.txt
+token.pickle
+address.txt
